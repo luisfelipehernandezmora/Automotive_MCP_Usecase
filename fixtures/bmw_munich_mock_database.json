@@ -1,0 +1,636 @@
+{
+  "ASSEMBLY_LINE_STATUS": {
+    "LINE-01": {
+      "line_name": "iX1 EV Assembly",
+      "status": "OPERATIONAL",
+      "active_shift": "MORNING_SHIFT_A",
+      "supervisor_on_duty": "Klaus Hoffmann",
+      "current_throughput_units_per_hour": 18,
+      "target_throughput_units_per_hour": 22,
+      "bottleneck_station": "Battery Pack Integration",
+      "bottleneck_severity": "LOW",
+      "active_cells": 8,
+      "idle_cells": 0,
+      "last_incident": "2026-07-20T06:15:00Z",
+      "last_incident_type": "Minor conveyor slip — resolved",
+      "imageUrl": "https://images.unsplash.com/photo-1647427060118-4911c9821b82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5OTQ3NTl8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwcm9ib3QlMjB3ZWxkaW5nJTIwYXV0b21vdGl2ZXxlbnwxfDB8fHwxNzg0NTczOTk1fDA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    "LINE-02": {
+      "line_name": "i4 EV Powertrain",
+      "status": "OPERATIONAL",
+      "active_shift": "MORNING_SHIFT_A",
+      "supervisor_on_duty": "Maria Schneider",
+      "current_throughput_units_per_hour": 20,
+      "target_throughput_units_per_hour": 24,
+      "bottleneck_station": "HV Cable Harness Routing",
+      "bottleneck_severity": "LOW",
+      "active_cells": 7,
+      "idle_cells": 1,
+      "last_incident": "2026-07-19T14:30:00Z",
+      "last_incident_type": "Thermal sensor calibration",
+      "imageUrl": "https://images.unsplash.com/photo-1579103769354-8796259d8d54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5OTQ3NTl8MHwxfHNlYXJjaHwyfHxpbmR1c3RyaWFsJTIwcm9ib3QlMjB3ZWxkaW5nJTIwYXV0b21vdGl2ZXxlbnwxfDB8fHwxNzg0NTczOTk1fDA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    "LINE-03": {
+      "line_name": "i4 EV/Hybrid Assembly",
+      "status": "DEGRADED",
+      "active_shift": "MORNING_SHIFT_A",
+      "supervisor_on_duty": "Thomas Weber",
+      "current_throughput_units_per_hour": 14,
+      "target_throughput_units_per_hour": 24,
+      "bottleneck_station": "Weld Joint Arm 4 (MCH-KUKA-WELD-04)",
+      "bottleneck_severity": "CRITICAL",
+      "active_cells": 5,
+      "idle_cells": 3,
+      "last_incident": "2026-07-20T07:15:00Z",
+      "last_incident_type": "Thermal overheat — O-ring micro-leak detected",
+      "imageUrl": "https://images.unsplash.com/photo-1595787142842-7404bc60470d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5OTQ3NTl8MHwxfHNlYXJjaHwxfHxCTVclMjBhc3NlbWJseSUyMGxpbmUlMjBtYW51ZmFjdHVyaW5nJTIwcGxhbnR8ZW58MXwwfHx8MTc4NDU3Mzk5NXww&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    "LINE-04": {
+      "line_name": "3 Series ICE Assembly",
+      "status": "OPERATIONAL",
+      "active_shift": "MORNING_SHIFT_A",
+      "supervisor_on_duty": "Hans Mueller",
+      "current_throughput_units_per_hour": 22,
+      "target_throughput_units_per_hour": 26,
+      "bottleneck_station": "Engine Block Mounting",
+      "bottleneck_severity": "MODERATE",
+      "active_cells": 8,
+      "idle_cells": 0,
+      "last_incident": "2026-07-20T05:45:00Z",
+      "last_incident_type": "Torque wrench calibration drift",
+      "imageUrl": "https://images.unsplash.com/photo-1663612450384-933b98db23d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5OTQ3NTl8MHwxfHNlYXJjaHwyfHxCTVclMjBhc3NlbWJseSUyMGxpbmUlMjBtYW51ZmFjdHVyaW5nJTIwcGxhbnR8ZW58MXwwfHx8MTc4NDU3Mzk5NXww&ixlib=rb-4.1.0&q=80&w=1080"
+    }
+  },
+  "MACHINE_HEALTH": {
+    "MCH-KUKA-WELD-04": {
+      "name": "KUKA Robotic Weld Joint Arm 4",
+      "assembly_line": "LINE-03",
+      "status": "NEEDS_MAINTENANCE",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 847,
+      "temperature_celsius": 88.5,
+      "vibration_amplitude_mm": 0.45,
+      "critical_faults": ["Hydraulic seal micro-leak", "Temperature overshoot"],
+      "runtime_hours_total": 12847,
+      "component_wear_percent": 78,
+      "next_scheduled_service": "2026-07-22",
+      "maintenance_priority": "URGENT"
+    },
+    "MCH-KUKA-WELD-02": {
+      "name": "KUKA Robotic Weld Joint Arm 2",
+      "assembly_line": "LINE-02",
+      "status": "OPERATIONAL",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 120,
+      "temperature_celsius": 72.3,
+      "vibration_amplitude_mm": 0.18,
+      "critical_faults": [],
+      "runtime_hours_total": 11200,
+      "component_wear_percent": 42,
+      "next_scheduled_service": "2026-08-15",
+      "maintenance_priority": "ROUTINE"
+    },
+    "MCH-KUKA-WELD-01": {
+      "name": "KUKA Robotic Weld Joint Arm 1",
+      "assembly_line": "LINE-01",
+      "status": "OPERATIONAL",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 156,
+      "temperature_celsius": 68.9,
+      "vibration_amplitude_mm": 0.16,
+      "critical_faults": [],
+      "runtime_hours_total": 10950,
+      "component_wear_percent": 38,
+      "next_scheduled_service": "2026-08-20",
+      "maintenance_priority": "ROUTINE"
+    },
+    "MCH-KUKA-WELD-07": {
+      "name": "KUKA Robotic Weld Joint Arm 7",
+      "assembly_line": "LINE-04",
+      "status": "OPERATIONAL",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 203,
+      "temperature_celsius": 71.2,
+      "vibration_amplitude_mm": 0.19,
+      "critical_faults": [],
+      "runtime_hours_total": 11500,
+      "component_wear_percent": 45,
+      "next_scheduled_service": "2026-08-10",
+      "maintenance_priority": "ROUTINE"
+    },
+    "MCH-ABB-STAMP-01": {
+      "name": "ABB Stamping Press 1",
+      "assembly_line": "LINE-01",
+      "status": "OPERATIONAL",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 89,
+      "temperature_celsius": 65.4,
+      "vibration_amplitude_mm": 0.22,
+      "critical_faults": [],
+      "runtime_hours_total": 9800,
+      "component_wear_percent": 35,
+      "next_scheduled_service": "2026-08-25",
+      "maintenance_priority": "ROUTINE"
+    },
+    "MCH-FANUC-PAINT-03": {
+      "name": "FANUC Paint Application Robot 3",
+      "assembly_line": "LINE-03",
+      "status": "OPERATIONAL",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 234,
+      "temperature_celsius": 58.7,
+      "vibration_amplitude_mm": 0.12,
+      "critical_faults": [],
+      "runtime_hours_total": 8900,
+      "component_wear_percent": 28,
+      "next_scheduled_service": "2026-09-05",
+      "maintenance_priority": "ROUTINE"
+    },
+    "MCH-SEW-CONV-05": {
+      "name": "SEW Conveyor Drive 5",
+      "assembly_line": "LINE-02",
+      "status": "OPERATIONAL",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 445,
+      "temperature_celsius": 62.1,
+      "vibration_amplitude_mm": 0.24,
+      "critical_faults": [],
+      "runtime_hours_total": 15600,
+      "component_wear_percent": 52,
+      "next_scheduled_service": "2026-07-28",
+      "maintenance_priority": "HIGH"
+    },
+    "MCH-SIEMENS-HVTEST-02": {
+      "name": "Siemens HV Test Station 2",
+      "assembly_line": "LINE-02",
+      "status": "OPERATIONAL",
+      "last_check_date": "2026-07-20",
+      "hours_since_last_service": 312,
+      "temperature_celsius": 55.3,
+      "vibration_amplitude_mm": 0.08,
+      "critical_faults": [],
+      "runtime_hours_total": 7200,
+      "component_wear_percent": 22,
+      "next_scheduled_service": "2026-09-10",
+      "maintenance_priority": "ROUTINE"
+    }
+  },
+  "IOT_TELEMETRY": {
+    "MCH-KUKA-WELD-04": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.38,
+      "vibration_peak": 0.45,
+      "temperature_celsius": 88.5,
+      "cycle_time_ms": 4200,
+      "target_cycle_time_ms": 3200,
+      "cycle_time_deviation_percent": 31.25,
+      "power_consumption_kw": 18.4,
+      "anomaly_score": 0.87
+    },
+    "MCH-KUKA-WELD-02": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.15,
+      "vibration_peak": 0.18,
+      "temperature_celsius": 72.3,
+      "cycle_time_ms": 3180,
+      "target_cycle_time_ms": 3200,
+      "cycle_time_deviation_percent": -0.63,
+      "power_consumption_kw": 14.2,
+      "anomaly_score": 0.12
+    },
+    "MCH-KUKA-WELD-01": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.14,
+      "vibration_peak": 0.16,
+      "temperature_celsius": 68.9,
+      "cycle_time_ms": 3195,
+      "target_cycle_time_ms": 3200,
+      "cycle_time_deviation_percent": -0.16,
+      "power_consumption_kw": 13.8,
+      "anomaly_score": 0.08
+    },
+    "MCH-KUKA-WELD-07": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.17,
+      "vibration_peak": 0.19,
+      "temperature_celsius": 71.2,
+      "cycle_time_ms": 3210,
+      "target_cycle_time_ms": 3200,
+      "cycle_time_deviation_percent": 0.31,
+      "power_consumption_kw": 14.5,
+      "anomaly_score": 0.14
+    },
+    "MCH-ABB-STAMP-01": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.20,
+      "vibration_peak": 0.22,
+      "temperature_celsius": 65.4,
+      "cycle_time_ms": 2850,
+      "target_cycle_time_ms": 2900,
+      "cycle_time_deviation_percent": -1.72,
+      "power_consumption_kw": 22.1,
+      "anomaly_score": 0.18
+    },
+    "MCH-FANUC-PAINT-03": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.11,
+      "vibration_peak": 0.12,
+      "temperature_celsius": 58.7,
+      "cycle_time_ms": 4500,
+      "target_cycle_time_ms": 4600,
+      "cycle_time_deviation_percent": -2.17,
+      "power_consumption_kw": 8.9,
+      "anomaly_score": 0.06
+    },
+    "MCH-SEW-CONV-05": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.22,
+      "vibration_peak": 0.24,
+      "temperature_celsius": 62.1,
+      "cycle_time_ms": 1200,
+      "target_cycle_time_ms": 1200,
+      "cycle_time_deviation_percent": 0.0,
+      "power_consumption_kw": 5.6,
+      "anomaly_score": 0.22
+    },
+    "MCH-SIEMENS-HVTEST-02": {
+      "timestamp": "2026-07-20T07:30:00Z",
+      "vibration_rms": 0.07,
+      "vibration_peak": 0.08,
+      "temperature_celsius": 55.3,
+      "cycle_time_ms": 8900,
+      "target_cycle_time_ms": 9000,
+      "cycle_time_deviation_percent": -1.11,
+      "power_consumption_kw": 3.2,
+      "anomaly_score": 0.04
+    }
+  },
+  "INVENTORY": {
+    "PRT-1104": {
+      "name": "Reinforced B-Pillar Stamping Bracket",
+      "current_stock": 8,
+      "safety_threshold": 25,
+      "unit_cost_eur": 145.50,
+      "supplier": "BMW Internal Supplier (Dingolfing)",
+      "lead_time_days": 14,
+      "last_restock_date": "2026-07-15",
+      "location": "Warehouse A, Rack 12-C",
+      "part_category": "BODY_STRUCTURAL"
+    },
+    "PRT-2201": {
+      "name": "HV Battery Module Connector",
+      "current_stock": 42,
+      "safety_threshold": 30,
+      "unit_cost_eur": 285.00,
+      "supplier": "BMW Internal Supplier (Regensburg)",
+      "lead_time_days": 7,
+      "last_restock_date": "2026-07-18",
+      "location": "Warehouse B, Rack 5-A",
+      "part_category": "EV_POWERTRAIN"
+    },
+    "PRT-3302": {
+      "name": "Engine Block Gasket Set",
+      "current_stock": 156,
+      "safety_threshold": 50,
+      "unit_cost_eur": 78.25,
+      "supplier": "BMW Internal Supplier (Munich)",
+      "lead_time_days": 3,
+      "last_restock_date": "2026-07-19",
+      "location": "Warehouse C, Rack 8-B",
+      "part_category": "ICE_POWERTRAIN"
+    },
+    "PRT-4403": {
+      "name": "Weld Torch Nozzle Assembly",
+      "current_stock": 12,
+      "safety_threshold": 20,
+      "unit_cost_eur": 95.75,
+      "supplier": "FANUC Direct",
+      "lead_time_days": 5,
+      "last_restock_date": "2026-07-17",
+      "location": "Warehouse A, Rack 3-D",
+      "part_category": "CONSUMABLE_SPARE"
+    },
+    "PRT-5505": {
+      "name": "Paint Spray Gun Filter",
+      "current_stock": 34,
+      "safety_threshold": 25,
+      "unit_cost_eur": 42.10,
+      "supplier": "Hoffmann Group",
+      "lead_time_days": 2,
+      "last_restock_date": "2026-07-20",
+      "location": "Warehouse D, Rack 2-A",
+      "part_category": "CONSUMABLE_SPARE"
+    },
+    "PRT-6606": {
+      "name": "Conveyor Belt Segment",
+      "current_stock": 5,
+      "safety_threshold": 8,
+      "unit_cost_eur": 320.00,
+      "supplier": "SEW Eurodrive",
+      "lead_time_days": 10,
+      "last_restock_date": "2026-07-14",
+      "location": "Warehouse A, Rack 15-E",
+      "part_category": "CONSUMABLE_SPARE"
+    },
+    "PRT-7707": {
+      "name": "Electrical Harness Connector",
+      "current_stock": 89,
+      "safety_threshold": 40,
+      "unit_cost_eur": 28.50,
+      "supplier": "Würth Germany",
+      "lead_time_days": 1,
+      "last_restock_date": "2026-07-20",
+      "location": "Warehouse B, Rack 6-C",
+      "part_category": "EXTERIOR_TRIM"
+    },
+    "PRT-8808": {
+      "name": "Hydraulic Seal Kit",
+      "current_stock": 3,
+      "safety_threshold": 10,
+      "unit_cost_eur": 185.00,
+      "supplier": "Keller GmbH",
+      "lead_time_days": 6,
+      "last_restock_date": "2026-07-16",
+      "location": "Warehouse C, Rack 11-A",
+      "part_category": "CONSUMABLE_SPARE"
+    },
+    "PRT-9909": {
+      "name": "Torque Wrench Calibration Block",
+      "current_stock": 7,
+      "safety_threshold": 5,
+      "unit_cost_eur": 125.00,
+      "supplier": "BMW Internal Supplier (Munich)",
+      "lead_time_days": 2,
+      "last_restock_date": "2026-07-19",
+      "location": "Warehouse D, Rack 4-B",
+      "part_category": "CONSUMABLE_SPARE"
+    },
+    "PRT-1010": {
+      "name": "O-Ring Seal (Hydraulic)",
+      "current_stock": 2,
+      "safety_threshold": 15,
+      "unit_cost_eur": 12.50,
+      "supplier": "Würth Germany",
+      "lead_time_days": 1,
+      "last_restock_date": "2026-07-18",
+      "location": "Warehouse C, Rack 9-D",
+      "part_category": "CONSUMABLE_SPARE"
+    },
+    "PRT-1111": {
+      "name": "Thermal Sensor Module",
+      "current_stock": 18,
+      "safety_threshold": 12,
+      "unit_cost_eur": 215.00,
+      "supplier": "Siemens Industrial",
+      "lead_time_days": 4,
+      "last_restock_date": "2026-07-19",
+      "location": "Warehouse B, Rack 7-E",
+      "part_category": "EV_POWERTRAIN"
+    },
+    "PRT-1212": {
+      "name": "Vibration Damper Pad",
+      "current_stock": 56,
+      "safety_threshold": 30,
+      "unit_cost_eur": 18.75,
+      "supplier": "Hoffmann Group",
+      "lead_time_days": 2,
+      "last_restock_date": "2026-07-20",
+      "location": "Warehouse A, Rack 14-C",
+      "part_category": "CONSUMABLE_SPARE"
+    }
+  },
+  "MULTI_PLANT_INVENTORY": {
+    "PRT-1104": {
+      "part_name": "Reinforced B-Pillar Stamping Bracket",
+      "munich_stock": 8,
+      "transfer_options": [
+        {
+          "source_plant": "Dingolfing",
+          "available_quantity": 120,
+          "transfer_cost_eur_per_unit": 15.00,
+          "transfer_time_hours": 2.5,
+          "distance_km": 85,
+          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "co2_impact_kg_per_unit": 0.8,
+          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@bmw.de)"
+        },
+        {
+          "source_plant": "Regensburg",
+          "available_quantity": 85,
+          "transfer_cost_eur_per_unit": 18.00,
+          "transfer_time_hours": 3.0,
+          "distance_km": 120,
+          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "co2_impact_kg_per_unit": 1.0,
+          "contact": "Logistics Coordinator: Anna Richter (anna.richter@bmw.de)"
+        }
+      ]
+    },
+    "PRT-4403": {
+      "part_name": "Weld Torch Nozzle Assembly",
+      "munich_stock": 12,
+      "transfer_options": [
+        {
+          "source_plant": "Dingolfing",
+          "available_quantity": 45,
+          "transfer_cost_eur_per_unit": 8.50,
+          "transfer_time_hours": 2.5,
+          "distance_km": 85,
+          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "co2_impact_kg_per_unit": 0.35,
+          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@bmw.de)"
+        }
+      ]
+    },
+    "PRT-5505": {
+      "part_name": "Paint Spray Gun Filter",
+      "munich_stock": 34,
+      "transfer_options": [
+        {
+          "source_plant": "Regensburg",
+          "available_quantity": 200,
+          "transfer_cost_eur_per_unit": 5.00,
+          "transfer_time_hours": 3.0,
+          "distance_km": 120,
+          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "co2_impact_kg_per_unit": 0.15,
+          "contact": "Logistics Coordinator: Anna Richter (anna.richter@bmw.de)"
+        }
+      ]
+    },
+    "PRT-1010": {
+      "part_name": "O-Ring Seal (Hydraulic)",
+      "munich_stock": 2,
+      "transfer_options": [
+        {
+          "source_plant": "Dingolfing",
+          "available_quantity": 500,
+          "transfer_cost_eur_per_unit": 2.00,
+          "transfer_time_hours": 2.5,
+          "distance_km": 85,
+          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "co2_impact_kg_per_unit": 0.05,
+          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@bmw.de)"
+        },
+        {
+          "source_plant": "Regensburg",
+          "available_quantity": 350,
+          "transfer_cost_eur_per_unit": 2.50,
+          "transfer_time_hours": 3.0,
+          "distance_km": 120,
+          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "co2_impact_kg_per_unit": 0.06,
+          "contact": "Logistics Coordinator: Anna Richter (anna.richter@bmw.de)"
+        }
+      ]
+    }
+  },
+  "EXTERNAL_MARKET": {
+    "PRT-1104": [
+      {
+        "supplier_id": "SUP-WUERTH-MUC",
+        "supplier": "Würth Germany",
+        "price_per_unit_eur": 215.00,
+        "delivery_eta": "2026-07-20T10:30:00Z",
+        "express_shipping_cost_eur": 45.00,
+        "co2_impact_kg": 2.1,
+        "minimum_order_quantity": 5,
+        "stock_confirmed": true,
+        "payment_terms": "Net 30",
+        "supplier_rating": 4.7
+      },
+      {
+        "supplier_id": "SUP-HOFFMANN-NUR",
+        "supplier": "Hoffmann Group",
+        "price_per_unit_eur": 195.00,
+        "delivery_eta": "2026-07-21T08:00:00Z",
+        "express_shipping_cost_eur": 15.00,
+        "co2_impact_kg": 8.4,
+        "minimum_order_quantity": 10,
+        "stock_confirmed": true,
+        "payment_terms": "Net 14",
+        "supplier_rating": 4.5
+      },
+      {
+        "supplier_id": "SUP-KELLER-STU",
+        "supplier": "Keller GmbH",
+        "price_per_unit_eur": 205.00,
+        "delivery_eta": "2026-07-22T14:00:00Z",
+        "express_shipping_cost_eur": 25.00,
+        "co2_impact_kg": 5.2,
+        "minimum_order_quantity": 8,
+        "stock_confirmed": true,
+        "payment_terms": "Net 21",
+        "supplier_rating": 4.3
+      }
+    ],
+    "PRT-4403": [
+      {
+        "supplier_id": "SUP-FANUC-DIR",
+        "supplier": "FANUC Direct",
+        "price_per_unit_eur": 110.00,
+        "delivery_eta": "2026-07-21T12:00:00Z",
+        "express_shipping_cost_eur": 30.00,
+        "co2_impact_kg": 1.8,
+        "minimum_order_quantity": 3,
+        "stock_confirmed": true,
+        "payment_terms": "Net 30",
+        "supplier_rating": 4.8
+      }
+    ],
+    "PRT-5505": [
+      {
+        "supplier_id": "SUP-HOFFMANN-NUR",
+        "supplier": "Hoffmann Group",
+        "price_per_unit_eur": 48.00,
+        "delivery_eta": "2026-07-20T16:00:00Z",
+        "express_shipping_cost_eur": 10.00,
+        "co2_impact_kg": 0.9,
+        "minimum_order_quantity": 5,
+        "stock_confirmed": true,
+        "payment_terms": "Net 14",
+        "supplier_rating": 4.5
+      }
+    ],
+    "PRT-1010": [
+      {
+        "supplier_id": "SUP-WUERTH-MUC",
+        "supplier": "Würth Germany",
+        "price_per_unit_eur": 15.00,
+        "delivery_eta": "2026-07-20T09:00:00Z",
+        "express_shipping_cost_eur": 5.00,
+        "co2_impact_kg": 0.1,
+        "minimum_order_quantity": 20,
+        "stock_confirmed": true,
+        "payment_terms": "Net 30",
+        "supplier_rating": 4.7
+      },
+      {
+        "supplier_id": "SUP-KELLER-STU",
+        "supplier": "Keller GmbH",
+        "price_per_unit_eur": 14.50,
+        "delivery_eta": "2026-07-21T10:00:00Z",
+        "express_shipping_cost_eur": 8.00,
+        "co2_impact_kg": 0.15,
+        "minimum_order_quantity": 25,
+        "stock_confirmed": true,
+        "payment_terms": "Net 21",
+        "supplier_rating": 4.3
+      }
+    ],
+    "PRT-8808": [
+      {
+        "supplier_id": "SUP-KELLER-STU",
+        "supplier": "Keller GmbH",
+        "price_per_unit_eur": 185.00,
+        "delivery_eta": "2026-07-30T10:00:00Z",
+        "express_shipping_cost_eur": 25.00,
+        "co2_impact_kg": 1.2,
+        "minimum_order_quantity": 1,
+        "stock_confirmed": true,
+        "payment_terms": "Net 21",
+        "supplier_rating": 4.3
+      }
+    ]
+  },
+  "EMERGENCY_PARTS": {
+    "LINE-03": [
+      {
+        "part_id": "PRT-1010",
+        "name": "O-Ring Seal (Hydraulic)",
+        "criticality": "CRITICAL",
+        "available_qty": 50,
+        "lead_time_hours": 2,
+        "cost_per_unit": 15.00,
+        "supplier": "Würth Germany"
+      },
+      {
+        "part_id": "PRT-8808",
+        "name": "Hydraulic Seal Kit",
+        "criticality": "CRITICAL",
+        "available_qty": 25,
+        "lead_time_hours": 6,
+        "cost_per_unit": 185.00,
+        "supplier": "Keller GmbH"
+      },
+      {
+        "part_id": "PRT-1111",
+        "name": "Thermal Sensor Module",
+        "criticality": "HIGH",
+        "available_qty": 18,
+        "lead_time_hours": 4,
+        "cost_per_unit": 215.00,
+        "supplier": "Siemens Industrial"
+      },
+      {
+        "part_id": "PRT-1212",
+        "name": "Vibration Damper Pad",
+        "criticality": "MEDIUM",
+        "available_qty": 56,
+        "lead_time_hours": 2,
+        "cost_per_unit": 18.75,
+        "supplier": "Hoffmann Group"
+      }
+    ]
+  }
+}

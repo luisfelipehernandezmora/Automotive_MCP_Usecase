@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "uri": "/plant-dashboard",
+      "name": "Plant Dashboard",
+      "description": "Real-time assembly line status with throughput and bottleneck alerts",
+      "tags": ["diagnostics", "plant", "dashboard"]
+    },
+    {
+      "uri": "/procurement-comparison",
+      "name": "Procurement Comparison",
+      "description": "Internal transfer vs external supplier sourcing matrix",
+      "tags": ["procurement", "sourcing"]
+    }
+  ],
+  "generatedAt": "2026-07-24T00:00:00.000Z"
+}
