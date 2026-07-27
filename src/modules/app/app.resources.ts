@@ -19,13 +19,13 @@ export class SystemInstructionsResources {
   @Resource({
     uri: 'system://instructions',
     name: 'Assistant Instructions',
-    description: 'Guidelines for the assistant when using BMW Munich Plant Ops tools',
+    description: 'Guidelines for the assistant when using Automotive Plant Ops tools',
     mimeType: 'text/plain',
   })
   async assistantInstructions(context: ExecutionContext) {
     return {
       type: 'text' as const,
-      text: `# BMW Munich Plant Operations Assistant Instructions
+      text: `# Automotive Plant Operations Assistant Instructions
 
 ${NO_GENERATIVE_UI_POLICY}
 
@@ -42,7 +42,7 @@ Call MCP tools; the host renders NitroStack widgets. Keep answers short.
 1. All lines → LINE-03 degraded
 2. Telemetry MCH-KUKA-WELD-04
 3. PRT-1010 → recommend Dingolfing; wait for confirmation
-4. PRT-8808 → Munich stock now; Keller later
+4. PRT-8808 → local Automotive Plant stock now; Keller later
 5. Recovery / ROI in **plain text only** (no dashboard UI)
 
 ## Response Format

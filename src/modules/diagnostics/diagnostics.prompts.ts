@@ -6,13 +6,13 @@ import { NO_GENERATIVE_UI_POLICY } from '../app/app.resources.js';
  */
 export class DiagnosticsPrompts {
   @Prompt({
-    name: 'bmw_munich_shift_demo',
-    title: 'BMW Munich morning shift demo',
+    name: 'automotive_plant_shift_demo',
+    title: 'Automotive Plant morning shift demo',
     description:
       'Guided Q1–Q5 plant crisis demo: line status → weld telemetry → PRT-1010 sourcing → PRT-8808 → recovery ROI. Pauses for purchase confirmation. Plain text + MCP widgets only.',
   })
   async shiftDemo(_args: Record<string, unknown>, context: ExecutionContext) {
-    context.logger.info('Generating BMW Munich shift demo prompt');
+    context.logger.info('Generating Automotive Plant shift demo prompt');
 
     return [
       {
@@ -22,7 +22,7 @@ export class DiagnosticsPrompts {
       },
       {
         role: 'user' as const,
-        content: `Run the BMW Munich morning-shift plant ops demo end-to-end.
+        content: `Run the Automotive Plant morning-shift plant ops demo end-to-end.
 
 ${NO_GENERATIVE_UI_POLICY}
 
@@ -44,7 +44,7 @@ THEN STOP and ask me to confirm before Step 4.
 
 STEP 4 — Seal kit (Q4) — after my confirmation
 Call sourcing tools for PRT-8808.
-Recommend: use Munich stock now; Keller buffer later.
+Recommend: use local Automotive Plant stock now; Keller buffer later.
 Ask brief confirmation.
 
 STEP 5 — Recovery / ROI (Q5) — after Step 4 confirmation (or if I say skip)

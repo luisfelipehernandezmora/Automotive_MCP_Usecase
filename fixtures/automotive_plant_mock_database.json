@@ -271,7 +271,7 @@
       "current_stock": 8,
       "safety_threshold": 25,
       "unit_cost_eur": 145.50,
-      "supplier": "BMW Internal Supplier (Dingolfing)",
+      "supplier": "Internal Supplier (Dingolfing)",
       "lead_time_days": 14,
       "last_restock_date": "2026-07-15",
       "location": "Warehouse A, Rack 12-C",
@@ -282,7 +282,7 @@
       "current_stock": 42,
       "safety_threshold": 30,
       "unit_cost_eur": 285.00,
-      "supplier": "BMW Internal Supplier (Regensburg)",
+      "supplier": "Internal Supplier (Regensburg)",
       "lead_time_days": 7,
       "last_restock_date": "2026-07-18",
       "location": "Warehouse B, Rack 5-A",
@@ -293,7 +293,7 @@
       "current_stock": 156,
       "safety_threshold": 50,
       "unit_cost_eur": 78.25,
-      "supplier": "BMW Internal Supplier (Munich)",
+      "supplier": "Internal Supplier (Automotive Plant)",
       "lead_time_days": 3,
       "last_restock_date": "2026-07-19",
       "location": "Warehouse C, Rack 8-B",
@@ -359,7 +359,7 @@
       "current_stock": 7,
       "safety_threshold": 5,
       "unit_cost_eur": 125.00,
-      "supplier": "BMW Internal Supplier (Munich)",
+      "supplier": "Internal Supplier (Automotive Plant)",
       "lead_time_days": 2,
       "last_restock_date": "2026-07-19",
       "location": "Warehouse D, Rack 4-B",
@@ -402,7 +402,7 @@
   "MULTI_PLANT_INVENTORY": {
     "PRT-1104": {
       "part_name": "Reinforced B-Pillar Stamping Bracket",
-      "munich_stock": 8,
+      "local_stock": 8,
       "transfer_options": [
         {
           "source_plant": "Dingolfing",
@@ -410,9 +410,9 @@
           "transfer_cost_eur_per_unit": 15.00,
           "transfer_time_hours": 2.5,
           "distance_km": 85,
-          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "transport_mode": "Internal plant logistics truck (EURO-6 diesel)",
           "co2_impact_kg_per_unit": 0.8,
-          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@bmw.de)"
+          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@automotive-plant.example)"
         },
         {
           "source_plant": "Regensburg",
@@ -420,15 +420,15 @@
           "transfer_cost_eur_per_unit": 18.00,
           "transfer_time_hours": 3.0,
           "distance_km": 120,
-          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "transport_mode": "Internal plant logistics truck (EURO-6 diesel)",
           "co2_impact_kg_per_unit": 1.0,
-          "contact": "Logistics Coordinator: Anna Richter (anna.richter@bmw.de)"
+          "contact": "Logistics Coordinator: Anna Richter (anna.richter@automotive-plant.example)"
         }
       ]
     },
     "PRT-4403": {
       "part_name": "Weld Torch Nozzle Assembly",
-      "munich_stock": 12,
+      "local_stock": 12,
       "transfer_options": [
         {
           "source_plant": "Dingolfing",
@@ -436,15 +436,15 @@
           "transfer_cost_eur_per_unit": 8.50,
           "transfer_time_hours": 2.5,
           "distance_km": 85,
-          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "transport_mode": "Internal plant logistics truck (EURO-6 diesel)",
           "co2_impact_kg_per_unit": 0.35,
-          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@bmw.de)"
+          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@automotive-plant.example)"
         }
       ]
     },
     "PRT-5505": {
       "part_name": "Paint Spray Gun Filter",
-      "munich_stock": 34,
+      "local_stock": 34,
       "transfer_options": [
         {
           "source_plant": "Regensburg",
@@ -452,15 +452,15 @@
           "transfer_cost_eur_per_unit": 5.00,
           "transfer_time_hours": 3.0,
           "distance_km": 120,
-          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "transport_mode": "Internal plant logistics truck (EURO-6 diesel)",
           "co2_impact_kg_per_unit": 0.15,
-          "contact": "Logistics Coordinator: Anna Richter (anna.richter@bmw.de)"
+          "contact": "Logistics Coordinator: Anna Richter (anna.richter@automotive-plant.example)"
         }
       ]
     },
     "PRT-1010": {
       "part_name": "O-Ring Seal (Hydraulic)",
-      "munich_stock": 2,
+      "local_stock": 2,
       "transfer_options": [
         {
           "source_plant": "Dingolfing",
@@ -468,9 +468,9 @@
           "transfer_cost_eur_per_unit": 2.00,
           "transfer_time_hours": 2.5,
           "distance_km": 85,
-          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "transport_mode": "Internal plant logistics truck (EURO-6 diesel)",
           "co2_impact_kg_per_unit": 0.05,
-          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@bmw.de)"
+          "contact": "Logistics Coordinator: Peter Bauer (peter.bauer@automotive-plant.example)"
         },
         {
           "source_plant": "Regensburg",
@@ -478,9 +478,9 @@
           "transfer_cost_eur_per_unit": 2.50,
           "transfer_time_hours": 3.0,
           "distance_km": 120,
-          "transport_mode": "Internal BMW logistics truck (EURO-6 diesel)",
+          "transport_mode": "Internal plant logistics truck (EURO-6 diesel)",
           "co2_impact_kg_per_unit": 0.06,
-          "contact": "Logistics Coordinator: Anna Richter (anna.richter@bmw.de)"
+          "contact": "Logistics Coordinator: Anna Richter (anna.richter@automotive-plant.example)"
         }
       ]
     }

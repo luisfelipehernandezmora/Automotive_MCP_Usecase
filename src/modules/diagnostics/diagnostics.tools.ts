@@ -1,5 +1,5 @@
 import { ToolDecorator as Tool, Widget, z, ExecutionContext, Injectable } from '@nitrostack/core';
-import database from '../../../fixtures/bmw_munich_mock_database.json' assert { type: 'json' };
+import database from '../../../fixtures/automotive_plant_mock_database.json' assert { type: 'json' };
 
 /**
  * Diagnostics Tools

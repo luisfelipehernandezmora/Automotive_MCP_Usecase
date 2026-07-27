@@ -1,5 +1,5 @@
 {
-  "name": "bmw-munich-plant-ops-widgets",
+  "name": "automotive-plant-ops-widgets",
   "version": "1.0.0",
   "type": "module",
   "private": true,
@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/ext-apps": ">=0.1.0",
-    "@nitrostack/core": "^1.0.13",
+    "@nitrostack/core": "^1.0.14",
     "@nitrostack/widgets": "^1.0.8",
     "next": "^14.2.5",
     "react": "^18.3.1",

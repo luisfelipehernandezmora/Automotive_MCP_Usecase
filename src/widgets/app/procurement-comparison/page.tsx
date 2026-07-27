@@ -32,7 +32,7 @@ interface SupplierOption {
 interface ProcurementData {
   part_id?: string;
   part_name?: string;
-  munich_stock?: number;
+  local_stock?: number;
   transfer_options?: TransferOption[];
   suppliers?: SupplierOption[];
 }
@@ -165,9 +165,9 @@ export default function ProcurementComparison() {
           }}
         >
           <strong>{data.part_name || data.part_id}</strong>
-          {data.munich_stock !== undefined && (
+          {data.local_stock !== undefined && (
             <div style={{ marginTop: '0.25rem', fontSize: '0.8rem', color: colors.muted }}>
-              Munich stock: {data.munich_stock} units
+              Local stock: {data.local_stock} units
             </div>
           )}
         </div>

@@ -13,7 +13,7 @@ import { SystemHealthCheck } from './health/system.health.js';
 @McpApp({
   module: AppModule,
   server: {
-    name: 'bmw-munich-plant-ops',
+    name: 'automotive-plant-ops',
     version: '1.0.0'
   },
   logging: {
@@ -22,7 +22,7 @@ import { SystemHealthCheck } from './health/system.health.js';
 })
 @Module({
   name: 'app',
-  description: 'BMW Munich Plant Operations & Procurement Assistant',
+  description: 'Automotive Plant Operations & Procurement Assistant',
   imports: [
     ConfigModule.forRoot(),
     AppSystemModule,

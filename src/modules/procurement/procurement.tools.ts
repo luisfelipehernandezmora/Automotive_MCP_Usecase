@@ -1,5 +1,5 @@
 import { ToolDecorator as Tool, Widget, z, ExecutionContext, Injectable } from '@nitrostack/core';
-import database from '../../../fixtures/bmw_munich_mock_database.json' assert { type: 'json' };
+import database from '../../../fixtures/automotive_plant_mock_database.json' assert { type: 'json' };
 
 /**
  * Procurement Tools (demo MVP)
@@ -13,7 +13,7 @@ export class ProcurementTools {
   @Tool({
     name: 'query_multi_plant_inventory_transfer',
     description:
-      'Searches adjacent BMW plants (Dingolfing, Regensburg) for internal surplus transfers with cost, delivery time, and CO2. Also includes external B2B quotes for the same part when available.',
+      'Searches adjacent plants (Dingolfing, Regensburg) for internal surplus transfers with cost, delivery time, and CO2. Also includes external B2B quotes for the same part when available.',
     inputSchema: z.object({
       part_id: z.string().describe('Part identifier (e.g., PRT-1010)'),
       quantity: z.number().optional().describe('Desired quantity (e.g., 50)'),
@@ -66,7 +66,7 @@ export class ProcurementTools {
     return {
       part_id: partId,
       part_name: transferData?.part_name,
-      munich_stock: transferData?.munich_stock,
+      local_stock: transferData?.local_stock,
       transfer_options: transferData?.transfer_options ?? [],
       suppliers,
       timestamp: new Date().toISOString(),
